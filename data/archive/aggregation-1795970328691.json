@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29T16:38:48.691Z",
+  "totalItemsFetched": 7,
+  "bySource": {
+    "Google News — Housing": 2,
+    "Google News — Transport": 3,
+    "Google News — Jobs & Business": 1,
+    "Google News — Local Community": 1
+  },
+  "byCategory": {
+    "housing": 2,
+    "transport": 3,
+    "employment": 1,
+    "community": 1
+  },
+  "byPriority": {
+    "medium": 7
+  },
+  "itemsInReviewQueue": 170
+}
