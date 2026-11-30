@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30T20:40:52.172Z",
+  "totalItemsFetched": 3,
+  "bySource": {
+    "Google News — HS2": 1,
+    "Google News — Transport": 1,
+    "Google News — Local Community": 1
+  },
+  "byCategory": {
+    "hs2": 1,
+    "transport": 1,
+    "community": 1
+  },
+  "byPriority": {
+    "medium": 3
+  },
+  "itemsInReviewQueue": 168
+}
