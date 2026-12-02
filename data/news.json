@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "id": "https-news-google-com-rss-articles-cbmi6gjbvv95cux",
+      "title": "Grassi Design Group Shapes a Georgia Residence Around a Centuries-Old Oak - Interior Design Magazine",
+      "excerpt": "Grassi Design Group Shapes a Georgia Residence Around a Centuries-Old Oak Interior Design Magazine",
+      "category": "Employment",
+      "date": "2026-12-01",
+      "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop",
+      "imageAlt": "Grassi Design Group Shapes a Georgia Residence Around a Centuries-Old Oak - Interior Design Magazine",
+      "body": "<p>Grassi Design Group Shapes a Georgia Residence Around a Centuries-Old Oak Interior Design Magazine</p><p><em>Source: <a href=\"https://news.google.com/rss/articles/CBMi6gJBVV95cUxPMzlmUnZlUnBLakpmN3NOWGpzNHlHM3pYaTNtaGh5akgzWFNBSmJjc0RIQV9ocUhHRFh5cXIyWUYxbjBvZHJ3Z1pRWWVnNW83NFJhS3ZPZU9SRW5kM3hYY1A5WWM2WUg2VkRGTFQwSy1LbWVNdkNpTlBvLXBPMnQ3Mm96UW9uR0U0enpsU2hjbjJpQXg2TW83VDhxd3I0UkpGNmw4bnpHYVV4SFNsNmNudno0c3RpWDM1aG44S0pualRvZkV4cHdLMU9GRTNDYlFGUFVvbkQ2dnNQc2F1dFpaMGtEQ3RTWDdUc2dUUEw1djlKWUUtSTJzZkdEWm1HdHNGbWxKRGM1azkyMTlmOXNFTlFRSVdNckdNNlo5Rl9PSXQ4Vm5pWmpNZGVtNW1fajlZcnF6NW9tSDljWXhQYThQYnlzUGpYTkwtZjZBenJCWGZ4RHdRMUwzSFo0bi1FN05vaEh1Um1HQmxWZw?oc=5\" target=\"_blank\" rel=\"noopener\">Google News — Jobs & Business</a></em></p>",
+      "author": "Old Oak Town"
+    },
+    {
       "id": "https-news-google-com-rss-articles-cbmi4gfbvv95cux",
       "title": "Euston HS2-linked redevelopment major plans move forward on three fronts - TransportXtra",
       "excerpt": "Euston HS2-linked redevelopment major plans move forward on three fronts TransportXtra",
@@ -254,7 +265,7 @@
       "author": "Old Oak Town"
     }
   ],
-  "total": 23,
+  "total": 24,
   "source": "auto",
-  "lastPublished": "2026-11-27T18:21:46.956Z"
+  "lastPublished": "2026-12-02T06:00:21.877Z"
 }
