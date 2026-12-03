@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03T09:39:24.929Z",
+  "totalItemsFetched": 13,
+  "bySource": {
+    "Construction Enquirer": 1,
+    "Ian Visits": 1,
+    "Google News — Old Oak Common": 4,
+    "Google News — Transport": 4,
+    "Google News — Jobs & Business": 3
+  },
+  "byCategory": {
+    "construction": 1,
+    "transport": 5,
+    "general": 4,
+    "employment": 3
+  },
+  "byPriority": {
+    "medium": 9,
+    "high": 4
+  },
+  "itemsInReviewQueue": 173
+}
