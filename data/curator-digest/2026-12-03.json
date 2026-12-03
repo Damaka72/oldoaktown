@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T10:31:28.345Z",
+  "stats": {
+    "totalInQueue": 171,
+    "candidates": 2,
+    "topPicks": 2,
+    "skipped": 0,
+    "pruned": 0
+  },
+  "topPicks": [
+    {
+      "id": "https-www-ianvisits-co-uk-articles-weekend-closure",
+      "title": "Weekend closures to affect Elizabeth line and Greater Anglia services",
+      "url": "https://www.ianvisits.co.uk/articles/weekend-closures-to-affect-elizabeth-line-and-greater-anglia-services-94293/",
+      "content": "There will be a lot of weekend closures affecting the Elizabeth line and Greater Anglia services in East London early next year. Engineering works on Anglia route (c) Network Rail Network Rail says that the weekend closures will mainly focus on finishing off a major track renewal that will be installed over Christmas at Forest Gate, as teams monitor and adjust eight new switches and crossings on this busy route into the capital to ensure it settles safely and performs reliably for passengers. New track and the ballast beneath naturally settle once trains begin running over it. Specialist tamping machines will be used to restore the correct track alignment once the ballast has settled.. These works will take place on selected weekends between early January and mid-February along the Great Eastern Main Line between Stratford and Chelmsford, on the London Overground Liberty Line between Romford and Upminster, and at specific times on the Southend Victoria and Southminster routes. Engineers will also be carrying out routine maintenance across the affected area while the lines are closed. Passengers travelling into the capital via Shenfield on weekends throughout January and early February are advised to check their journey before travelling and allow extra time where necessary. Travel Information for Elizabeth line and Liberty line customers Saturday 9 and Sunday 10 January 2027 Saturday 16 and Sunday 17 January 2027 Sunday 24 January 2027 Sunday 31 January 2027 Sunday 14 February 2027 Elizabeth line services will not operate between Liverpool Street National Rail station and Shenfield. A reduced Elizabeth line service between Paddington and Abbey Wood will run, calling at Liverpool Street Elizabeth line station and Whitechapel. The London Overground’s Liberty line will not operate. Travel Information for Greater Anglia customers Saturday 9 January 2027 Saturday 16 January 2027 Greater Anglia services on the Great Eastern main line will not operate between Ingatestone and London Liverpool Street. Trains will continue to run between Norwich, Ipswich, Clacton and Shenfield, connecting into rail replacement buses at Ingatestone to Newbury Park for Central line services into Stratford and Liverpool Street station. Trains will continue to operate between Southend Victoria/Southminster and Shenfield, connecting into rail replacement buses at Shenfield to Newbury Park. Sunday 10 January 2027* Sunday 17 January 2027* Sunday 24 January 2027 Sunday 31 January 2027 Sunday 14 February 2027 Greater Anglia services on the Great Eastern main line will not operate between Beaulieu Park and London Liverpool Street. Trains will continue to run between Norwich, Ipswich, Clacton and Beaulieu Park, connecting into rail replacement buses to Newbury Park for Central line services. *On Sunday 10 and 17 January 2027 only, trains will continue to operate between Southend Victoria/Shenfield and Billericay connecting into rail replacement buses to Newbury Park. On Sunday 24 and Sunday 31 January and Sunday 14 February, buses will replace train services between Southend Victoria and London, connecting into Newbury Park for Central line services to Stratford/Liverpool Street. Buses will also replace trains between Southminster and Wickford, connecting into bus services to Newbury Park.",
+      "contentSnippet": "There will be a lot of weekend closures affecting the Elizabeth line and Greater Anglia services in East London early next year. Engineering works on Anglia route (c) Network Rail Network Rail says that the weekend closures will mainly focus on finishing off a major track renewal that will be instal",
+      "publishDate": "Wed, 02 Dec 2026 14:00:53 +0000",
+      "author": "ianVisits",
+      "source": {
+        "name": "Ian Visits",
+        "url": "https://www.ianvisits.co.uk/feed/",
+        "category": "transport",
+        "priority": "medium"
+      },
+      "tags": [
+        "london",
+        "transport",
+        "local"
+      ],
+      "imageUrl": "https://www.ianvisits.co.uk/articles/wp-content/uploads/sites/2/2026/10/Engineering-works-on-Anglia-route_cropped-1024x683.jpg",
+      "metadata": {
+        "fetchedAt": "2026-12-03T09:39:14.141Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 22,
+      "editorialNote": "**Editorial Note:**\n\nThis Elizabeth line update matters—it's our link to jobs and homes across London. Before publishing, confirm: which specific weekends affected? Does this impact Old Oak Common station? Add local travel alternatives and timeline for completion. Source Ian Visits well, but verify Network Rail quotes directly."
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmivwfbvv95cux",
+      "title": "Southall Station has highest number of signal failures on Elizabeth Line - North West Londoner",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb21idkdPUnBrSWx0Qnk0RUZEMW81MUV3YXdWUUNYSE03WlBpT3V4THhfT190UGtFUC14OEIxamhJYk83Ylg0R2ZKQXBwNUhqZHd2VHhvRjlfbkN4OHNnVlBWZlVsREFxemt3R0t1YTA3NXBZaHg4c1pFMWZkSlhURENQak0wSW9xU3VCUFI3eTh5Sm9ucGVKSmtpMUVLdVJXMjZIR29YeDNpZzRRamRXZ0x3QjhyaEV6WV9XTTFvSQ?oc=5",
+      "content": "Southall Station has highest number of signal failures on Elizabeth Line North West Londoner",
+      "contentSnippet": "Southall Station has highest number of signal failures on Elizabeth Line North West Londoner",
+      "publishDate": "Wed, 02 Dec 2026 18:14:39 GMT",
+      "author": "Google News — Transport",
+      "source": {
+        "name": "Google News — Transport",
+        "url": "https://news.google.com/rss/search?q=%22Elizabeth%20line%22%20OR%20%22Old%20Oak%20Common%20station%22%20OR%20%22Old%20Oak%22%20rail%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "transport",
+        "priority": "medium"
+      },
+      "tags": [
+        "transport",
+        "elizabeth line"
+      ],
+      "imageUrl": null,
+      "metadata": {
+        "fetchedAt": "2026-12-03T09:39:21.045Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 19,
+      "editorialNote": "**Editorial Note:**\n\nSouthall's signal failures directly affect Old Oak commuters relying on the Elizabeth Line for jobs across London. We should verify failure frequency, impact on service reliability, and TfL's repair timeline. Consider adding: how this delays regeneration workers and whether infrastructure investment matches Local Plan growth targets."
+    }
+  ],
+  "skipped": []
+}
