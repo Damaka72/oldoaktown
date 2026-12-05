@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05T16:43:14.409Z",
+  "totalItemsFetched": 9,
+  "bySource": {
+    "Google News — Old Oak Common": 2,
+    "Google News — HS2": 2,
+    "Google News — Housing": 1,
+    "Google News — Transport": 2,
+    "Google News — Jobs & Business": 1,
+    "Google News — Local Community": 1
+  },
+  "byCategory": {
+    "general": 2,
+    "hs2": 2,
+    "housing": 1,
+    "transport": 2,
+    "employment": 1,
+    "community": 1
+  },
+  "byPriority": {
+    "high": 2,
+    "medium": 7
+  },
+  "itemsInReviewQueue": 177
+}
