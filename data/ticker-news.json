@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:11:16.234Z",
+  "updatedAt": "2026-12-07T20:34:36.590Z",
   "items": [
     {
       "title": "HS2 work will continue on Christmas Day - Camden New Journal",
@@ -8,14 +8,6 @@
       "category": "hs2",
       "publishDate": "Thu, 03 Dec 2026 15:18:26 GMT",
       "contentSnippet": "HS2 work will continue on Christmas Day Camden New Journal"
-    },
-    {
-      "title": "HS2 tunnel breakthrough reaches Old Oak Common superhub station - Geoengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XZVpaeURuS3ZRSE0tcU5lOGkzVVNBMmZnR0JHblZNbjl2LW56SktDTC01SkRRSlpZV0VKRG9TSVpoWmZyaUotYUpaNmQ4b2ptaGpfSmNKWkU2XzJKU2pEeQ?oc=5",
-      "source": "Google News — HS2",
-      "category": "hs2",
-      "publishDate": "Wed, 02 Dec 2026 05:12:58 GMT",
-      "contentSnippet": "HS2 tunnel breakthrough reaches Old Oak Common superhub station Geoengineer.org"
     },
     {
       "title": "Two former London Drugs employees handed conditional sentence for $39,000 fraud - North Shore News",
@@ -76,8 +68,8 @@
     {
       "title": "HS2 Euston tunnel reaches halfway mark: 2.25 miles bored under London - London Evening Standard",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXh2VHhwWFZyV0JSOWp6RGJsbUVzLTIwNHlBYTY0RGpZbmhsbnBZQXJkeVVBMFZ2OFVmNEpxd1hudVZiZDYwWFlTVGJuZEdkTVFDSEQ5WnBnSTE1Qlo1TGpyNG4zN3FQd0xoc3ctQlg3QWp1ejlZWWNDZGFWdkFkTE5oaThaWmN5Zk1nRUpJYmU?oc=5",
-      "source": "Google News — HS2",
-      "category": "hs2",
+      "source": "Google News",
+      "category": "general",
       "publishDate": "Mon, 23 Nov 2026 08:00:00 GMT",
       "contentSnippet": "HS2 Euston tunnel reaches halfway mark: 2.25 miles bored under London London Evening Standard"
     },
@@ -88,6 +80,14 @@
       "category": "hs2",
       "publishDate": "Mon, 23 Nov 2026 08:00:00 GMT",
       "contentSnippet": "HS2 tunnels to Euston pass halfway point New Civil Engineer"
+    },
+    {
+      "title": "HS2 Euston tunnel reaches halfway mark: 2.25 miles bored under London - London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXh2VHhwWFZyV0JSOWp6RGJsbUVzLTIwNHlBYTY0RGpZbmhsbnBZQXJkeVVBMFZ2OFVmNEpxd1hudVZiZDYwWFlTVGJuZEdkTVFDSEQ5WnBnSTE1Qlo1TGpyNG4zN3FQd0xoc3ctQlg3QWp1ejlZWWNDZGFWdkFkTE5oaThaWmN5Zk1nRUpJYmU?oc=5",
+      "source": "Google News — HS2",
+      "category": "hs2",
+      "publishDate": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "contentSnippet": "HS2 Euston tunnel reaches halfway mark: 2.25 miles bored under London London Evening Standard"
     },
     {
       "title": "Mace Dragados seeks scaffold contractor for £5m HS2 Euston package - Scaffmag",
