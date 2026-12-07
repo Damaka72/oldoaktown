@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T22:01:51.339Z",
+  "stats": {
+    "totalInQueue": 172,
+    "candidates": 2,
+    "topPicks": 2,
+    "skipped": 0,
+    "pruned": 3
+  },
+  "topPicks": [
+    {
+      "id": "https-www-ianvisits-co-uk-articles-tfl-finds-a-fix",
+      "title": "TfL finds a fix for Ealing Broadway’s Elizabeth line platform gap",
+      "url": "https://www.ianvisits.co.uk/articles/tfl-finds-a-fix-for-ealing-broadways-elizabeth-line-platform-gap-94697/",
+      "content": "The large gap between the platform and Elizabeth line trains at Ealing Broadway station will soon shrink after TfL and Network Rail agreed to make changes to the platform design. (c) ianVisits Currently, a substantial vertical gap between the trains and platforms has caused accidents and prompted widespread calls for a fix. Part of the issue is that the platforms, which are managed by Network Rail, comply with national standards, so while obviously a problem, they’re not technically at fault. During a transport meeting at the GLA last week, in response to a question from Bassam Mahfouz AM, who described the gap as “absolutely dangerous”, TfL’s Commissioner, Andy Lord, said that it’s a “serious issue that I have taken direct personal interest in”. Andy Lord also confirmed that since TfL put in additional resources at the station following previous complaints, the number of incidents has reduced significantly. However, the gap remains a problem. He then announced that TfL has agreed to fund work to raise the height of the platforms at the station, and Network Rail has also agreed to make some adjustments to the overhead power cables (OLE) so that space remains within standards. Full details are to be confirmed, but a TfL spokesperson has told ianVisits that they will raise a section of the platform to reduce the height gap. These platform humps (similar to Harrington humps) will significantly reduce the platform gaps where they are installed. A TfL spokesperson said: “Safety is our number one priority, and we have worked with Network Rail and GTS, the operator of the Elizabeth line, to explore options to reduce the gap between the train and the platform at Ealing Broadway station. Plans are being developed to raise a section of the platform, and subject to the required approvals we expect the platform work to begin in autumn next year during a period of planned engineering work. While this work progresses, GTS will continue to support customers at the station with additional staff on the platform, improved signage and more announcements on both trains and platforms.&#8221; In the meantime, TfL provides manual boarding ramps at Ealing Broadway station for anyone who needs them, and staff are available to assist anyone who needs help. Staff have also been briefed to quickly identify and support vulnerable customers or those with reduced mobility.",
+      "contentSnippet": "The large gap between the platform and Elizabeth line trains at Ealing Broadway station will soon shrink after TfL and Network Rail agreed to make changes to the platform design. (c) ianVisits Currently, a substantial vertical gap between the trains and platforms has caused accidents and prompted wi",
+      "publishDate": "Mon, 07 Dec 2026 15:35:21 +0000",
+      "author": "ianVisits",
+      "source": {
+        "name": "Ian Visits",
+        "url": "https://www.ianvisits.co.uk/feed/",
+        "category": "transport",
+        "priority": "medium"
+      },
+      "tags": [
+        "london",
+        "transport",
+        "local"
+      ],
+      "imageUrl": "https://www.ianvisits.co.uk/articles/wp-content/uploads/sites/2/2026/12/ealing-broadway-elizabeth-line-pram-platform-gap-1024x683.jpg",
+      "metadata": {
+        "fetchedAt": "2026-12-07T21:14:17.869Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 19,
+      "editorialNote": "**Editorial Note:**\n\nThis matters: Old Oak residents will use Ealing Broadway as a key Elizabeth line gateway—platform safety is essential. Add context: how this fix affects Old Oak Common station's design; Elizabeth line opening timeline. Fact-check: specific gap measurements, TfL/Network Rail agreement details, and implementation timeline for residents."
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmirgjbvv95cux",
+      "title": "A Homeowner Says a New Neighbor Asked Him to Cut Down His Decades-Old Oak Over Leaves in Her Pool, Something 4 Earlier Neighbors Never Asked - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNV0FSRzRGa0Rpejd3OW5XYXI2WXlNdmxxdWhIWlFPMFBWYkV0QUJaVWxyMXpJNEJXUTBpQUJBc2xONXNOSGd2VUt1UTRWNWVMQUl0b1M2WjJWRzVIa2I2R3pydkY4M1h3LVk0UUZGTmZ5dkpsSjlCaDdvX3otUDRJbVk1eWUyTW5HQng0YWt5Zk4xZDB6ZEd2akgwQ2JHY0hMdjVERW1qSUVWR25RSlMzRjRjZmpIaVdrLWJGMnd3Nm42b1hNMTdOLTJEM3dSWUVLeHk1SmdJakhxNXdkQUVaZWhHcDVpSTBJdVhnWW5lcjdUOG01UUphR0w4dGkteHpaM0lPU0FDc3VzVktnS1AtaldjY3dZV0dvN3pIY0RWTzFTRHR0REJDaFc5N2pKZw?oc=5",
+      "content": "A Homeowner Says a New Neighbor Asked Him to Cut Down His Decades-Old Oak Over Leaves in Her Pool, Something 4 Earlier Neighbors Never Asked NewsBreak: Local News & Alerts",
+      "contentSnippet": "A Homeowner Says a New Neighbor Asked Him to Cut Down His Decades-Old Oak Over Leaves in Her Pool, Something 4 Earlier Neighbors Never Asked NewsBreak: Local News & Alerts",
+      "publishDate": "Sat, 05 Dec 2026 17:17:03 GMT",
+      "author": "Google News — Local Community",
+      "source": {
+        "name": "Google News — Local Community",
+        "url": "https://news.google.com/rss/search?q=(%22Old%20Oak%22%20OR%20%22Harlesden%22%20OR%20%22Wormwood%20Scrubs%22%20OR%20%22North%20Acton%22)%20community%20OR%20residents%20OR%20council%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "community",
+        "priority": "medium"
+      },
+      "tags": [
+        "community",
+        "local"
+      ],
+      "imageUrl": null,
+      "metadata": {
+        "fetchedAt": "2026-12-07T21:14:27.590Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 16,
+      "editorialNote": "**Editorial Note:**\n\nThis neighborly dispute reflects broader tensions as Old Oak regenerates—new residents arriving amid established communities. Before republishing, verify: homeowner identity, timeline, prior neighbor communications. Add local context: tree preservation policies, mediation services available through [Council]. Frame as community integration challenge, not just conflict."
+    }
+  ],
+  "skipped": []
+}
