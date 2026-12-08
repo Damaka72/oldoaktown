@@ -81,87 +81,36 @@
       "status": "upcoming"
     },
     {
-      "id": "eb-2005067649314",
-      "title": "Willesden Green Christmas Celebration",
-      "date": "2026-12-05",
+      "id": "eb-1998358753827",
+      "title": "Join the Christmas Celebrations with the Royal Philharmonic Orchestra",
+      "date": "2026-12-09",
       "startTime": null,
       "endTime": null,
       "location": {
         "name": "The Library at Willesden Green",
         "address": "95 High Road, London, NW10 2SF"
       },
-      "description": "Enjoy a Christmas fête, grotto, crafts, storytelling, tree-lighting countdown and community carol sing-along in Willesden Green.",
+      "description": "This informal and interactive concert will feature orchestral musicians in a fun and festive hour-long musical programme.",
       "category": "community",
-      "registrationUrl": "https://www.eventbrite.com/e/willesden-green-christmas-celebration-tickets-2005067649314",
-      "sourceUrl": "https://www.eventbrite.com/e/willesden-green-christmas-celebration-tickets-2005067649314",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/join-the-christmas-celebrations-with-the-royal-philharmonic-orchestra-tickets-1998358753827",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/join-the-christmas-celebrations-with-the-royal-philharmonic-orchestra-tickets-1998358753827",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-1996090137334",
-      "title": "Guided Walk: Hidden Histories: The Stories of Willesden Jewish Cemetery",
-      "date": "2026-12-06",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "Willesden Jewish Cemetery",
-        "address": "Beaconsfield Road, London, NW10 2JE"
-      },
-      "description": "Guided walk at London's most surprising cemetery.",
-      "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996090137334",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996090137334",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2004260752865",
-      "title": "Fair votes. Fair media. Fair taxes. Can Andy Burnham bring better?",
-      "date": "2026-12-08",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "St Lukes West Kilburn",
-        "address": "Fernhead Road, London, W9 3EH"
-      },
-      "description": "Melissa Benn meets The Better Coalition, the new campaign alliance with 3 game-changing demands of the Burnham government: can they succeed?",
-      "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/fair-votes-fair-media-fair-taxes-can-andy-burnham-bring-better-tickets-2004260752865",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/fair-votes-fair-media-fair-taxes-can-andy-burnham-bring-better-tickets-2004260752865",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2004822192145",
-      "title": "VEJ OUT! Improv Comedy night",
-      "date": "2026-12-10",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "The Foundry Collective",
-        "address": "1 Victoria Road, London, W3 6FA"
-      },
-      "description": "Get ready to laugh your socks off with some wild, unscripted fun at VEJ OUT! Improv Comedy night. Feel free to come join in or just watch!",
-      "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/vej-out-improv-comedy-night-tickets-2004822192145",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/vej-out-improv-comedy-night-tickets-2004822192145",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2004289460731",
-      "title": "Winter Together @ Westcott Park",
+      "id": "eb-2004024469134",
+      "title": "Soup Stop",
       "date": "2026-12-11",
       "startTime": null,
       "endTime": null,
       "location": {
-        "name": "Westcot Park Community Centre",
-        "address": "13 Ferguson Drive, London, W3 6YP"
+        "name": "Old Oak Community & Childrens Centre",
+        "address": "76 Braybrook Street, London, W12 0AP"
       },
-      "description": "Come and join us for an afternoon of winter themed arts, crafts, movement, games and more at Westcott Park Community Centre!",
+      "description": "Come warm up with some tasty homemade soup and good vibes at our cozy community hangout!",
       "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/winter-together-westcott-park-tickets-2004289460731",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/winter-together-westcott-park-tickets-2004289460731",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/soup-stop-tickets-2004024469134",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/soup-stop-tickets-2004024469134",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -234,19 +183,19 @@
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-2001489240196",
-      "title": "Gentle Walks: Jewish Life, Heritage and Hidden Stories",
-      "date": "2027-01-10",
+      "id": "eb-1996092802305",
+      "title": "Guided Walk: Hidden Histories: The Stories of Willesden Jewish Cemetery",
+      "date": "2026-12-20",
       "startTime": null,
       "endTime": null,
       "location": {
         "name": "Willesden Jewish Cemetery",
         "address": "Beaconsfield Road, London, NW10 2JE"
       },
-      "description": "Special guided walk for those who might find walking challenging but still wish to enjoy the benefits of a leisurely stroll",
+      "description": "Guided walk at London's most surprising cemetery.",
       "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/gentle-walks-jewish-life-heritage-and-hidden-stories-tickets-2001489240196",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/gentle-walks-jewish-life-heritage-and-hidden-stories-tickets-2001489240196",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996092802305",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996092802305",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -285,24 +234,7 @@
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-2004128572510",
-      "title": "Kintsugi Workshop",
-      "date": "2027-01-22",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "Mini Picassos",
-        "address": "8 Station Terrace, London, NW10 5RT"
-      },
-      "description": "Kintsugi, the ancient craft of mending once loved china with the golden seal. Embrace the imperfections in life and celebrate the history.",
-      "category": "networking",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2005387006520",
+      "id": "eb-2006135202394",
       "title": "Refuge and Rescue: Hidden Stories, Extraordinary Lives",
       "date": "2027-01-27",
       "startTime": null,
@@ -313,8 +245,8 @@
       },
       "description": "Special guided walk for Holocaust Memorial Day",
       "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/refuge-and-rescue-hidden-stories-extraordinary-lives-tickets-2005387006520",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/refuge-and-rescue-hidden-stories-extraordinary-lives-tickets-2005387006520",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/refuge-and-rescue-hidden-stories-extraordinary-lives-tickets-2006135202394",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/refuge-and-rescue-hidden-stories-extraordinary-lives-tickets-2006135202394",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -366,6 +298,57 @@
       "category": "community",
       "registrationUrl": "https://www.eventbrite.co.uk/e/as-breathing-is-an-exhibition-by-sonia-kapadia-tickets-2005686327798",
       "sourceUrl": "https://www.eventbrite.co.uk/e/as-breathing-is-an-exhibition-by-sonia-kapadia-tickets-2005686327798",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-1996355413783",
+      "title": "Cornwall Photography Tour (incl accomm & rtn transport from London)",
+      "date": "2027-03-02",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "West Acton",
+        "address": "Princes Gardens, London, W3 0LG"
+      },
+      "description": "Join us for a 6-day photo tour of Cornwall! Max 5, coastal cliffs, standing stones & Bodmin Moor, incl transport & accomm from London.",
+      "category": "tour",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/cornwall-photography-tour-incl-accomm-rtn-transport-from-london-tickets-1996355413783",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/cornwall-photography-tour-incl-accomm-rtn-transport-from-london-tickets-1996355413783",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-2006066035514",
+      "title": "Lunchtime Concert at Willesden Green Library",
+      "date": "2027-03-04",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "The Library at Willesden Green",
+        "address": "95 High Road, London, NW10 2SF"
+      },
+      "description": "Join musicians from the Royal Philharmonic Orchestra for a relaxed and interactive free lunchtime concert to celebrate World Book Day.",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/lunchtime-concert-at-willesden-green-library-tickets-2006066035514",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/lunchtime-concert-at-willesden-green-library-tickets-2006066035514",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-2004360679749",
+      "title": "Women of Willesden - Guided Walk of Willesden Jewish Cemetery",
+      "date": "2027-03-07",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Willesden Jewish Cemetery",
+        "address": "Beaconsfield Road, London, NW10 2JE"
+      },
+      "description": "Join us for the Women of Willesden guided walk to celebrate some of the amazing women buried in the cemetery.",
+      "category": "tour",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/women-of-willesden-guided-walk-of-willesden-jewish-cemetery-tickets-2004360679749",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/women-of-willesden-guided-walk-of-willesden-jewish-cemetery-tickets-2004360679749",
       "status": "upcoming",
       "source": "auto-eventbrite"
     }
