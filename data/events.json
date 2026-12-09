@@ -81,40 +81,6 @@
       "status": "upcoming"
     },
     {
-      "id": "eb-1998358753827",
-      "title": "Join the Christmas Celebrations with the Royal Philharmonic Orchestra",
-      "date": "2026-12-09",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "The Library at Willesden Green",
-        "address": "95 High Road, London, NW10 2SF"
-      },
-      "description": "This informal and interactive concert will feature orchestral musicians in a fun and festive hour-long musical programme.",
-      "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/join-the-christmas-celebrations-with-the-royal-philharmonic-orchestra-tickets-1998358753827",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/join-the-christmas-celebrations-with-the-royal-philharmonic-orchestra-tickets-1998358753827",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2004024469134",
-      "title": "Soup Stop",
-      "date": "2026-12-11",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "Old Oak Community & Childrens Centre",
-        "address": "76 Braybrook Street, London, W12 0AP"
-      },
-      "description": "Come warm up with some tasty homemade soup and good vibes at our cozy community hangout!",
-      "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/soup-stop-tickets-2004024469134",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/soup-stop-tickets-2004024469134",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
       "id": "eb-2004477013707",
       "title": "Re'Store Christmas Workshops at Acton Makers Market",
       "date": "2026-12-12",
@@ -234,6 +200,23 @@
       "source": "auto-eventbrite"
     },
     {
+      "id": "eb-2004128572510",
+      "title": "Kintsugi Workshop",
+      "date": "2027-01-22",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Mini Picassos",
+        "address": "8 Station Terrace, London, NW10 5RT"
+      },
+      "description": "Kintsugi, the ancient craft of mending once loved china with the golden seal. Embrace the imperfections in life and celebrate the history.",
+      "category": "networking",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
       "id": "eb-2006135202394",
       "title": "Refuge and Rescue: Hidden Stories, Extraordinary Lives",
       "date": "2027-01-27",
@@ -285,23 +268,6 @@
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-2005686327798",
-      "title": "As Breathing Is - An Exhibition by Sonia Kapadia",
-      "date": "2027-02-20",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "Yellowhammer Bar",
-        "address": "21 Sunbeam Rd, London, London, NW10 6JP"
-      },
-      "description": "Please join me for an evening full of art, music, drinks and good company! :)",
-      "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/as-breathing-is-an-exhibition-by-sonia-kapadia-tickets-2005686327798",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/as-breathing-is-an-exhibition-by-sonia-kapadia-tickets-2005686327798",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
       "id": "eb-1996355413783",
       "title": "Cornwall Photography Tour (incl accomm & rtn transport from London)",
       "date": "2027-03-02",
@@ -336,8 +302,8 @@
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-2004360679749",
-      "title": "Women of Willesden - Guided Walk of Willesden Jewish Cemetery",
+      "id": "eb-2006245134203",
+      "title": "Guided walk: Women of Willesden",
       "date": "2027-03-07",
       "startTime": null,
       "endTime": null,
@@ -347,8 +313,8 @@
       },
       "description": "Join us for the Women of Willesden guided walk to celebrate some of the amazing women buried in the cemetery.",
       "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/women-of-willesden-guided-walk-of-willesden-jewish-cemetery-tickets-2004360679749",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/women-of-willesden-guided-walk-of-willesden-jewish-cemetery-tickets-2004360679749",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-women-of-willesden-tickets-2006245134203",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-women-of-willesden-tickets-2006245134203",
       "status": "upcoming",
       "source": "auto-eventbrite"
     }
