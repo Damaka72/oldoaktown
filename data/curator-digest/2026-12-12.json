@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T01:45:56.915Z",
+  "stats": {
+    "totalInQueue": 167,
+    "candidates": 0,
+    "topPicks": 0,
+    "skipped": 0,
+    "pruned": 5
+  },
+  "topPicks": [],
+  "skipped": []
+}
