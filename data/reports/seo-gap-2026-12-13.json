@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "totalPublished": 24,
+  "gaps": [
+    {
+      "topic": "OPDC planning decisions",
+      "keywords": [
+        "opdc",
+        "planning",
+        "masterplan",
+        "application",
+        "consent"
+      ],
+      "pillar": 1,
+      "targetDays": 21,
+      "lastCovered": null,
+      "daysSince": null,
+      "urgent": true
+    },
+    {
+      "topic": "HS2 delay & budget analysis",
+      "keywords": [
+        "delay",
+        "budget",
+        "overspend",
+        "2039",
+        "timeline"
+      ],
+      "pillar": 3,
+      "targetDays": 60,
+      "lastCovered": null,
+      "daysSince": null,
+      "urgent": true
+    }
+  ],
+  "briefs": [],
+  "topicsOnTrack": 8
+}
