@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13T23:21:54.193Z",
+  "totalItemsFetched": 7,
+  "bySource": {
+    "Google News — Old Oak Common": 2,
+    "Google News — OPDC & Planning": 1,
+    "Google News — Transport": 3,
+    "Google News — Jobs & Business": 1
+  },
+  "byCategory": {
+    "general": 2,
+    "construction": 1,
+    "transport": 3,
+    "employment": 1
+  },
+  "byPriority": {
+    "high": 3,
+    "medium": 4
+  },
+  "itemsInReviewQueue": 167
+}
