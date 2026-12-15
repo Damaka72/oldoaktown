@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:51:40.393Z",
+  "subject": "This Week in Old Oak & Park Royal",
+  "intro": "A major funding boost for Park Royal's hotel plans, news on the Elizabeth line, and a neighbourly dispute over trees. Here's what's been happening locally.",
+  "news": [
+    {
+      "title": "Puma provides £90m loan for Park Royal hotel scheme - BE News",
+      "excerpt": "Puma provides £90m loan for Park Royal hotel scheme BE News",
+      "category": "News",
+      "date": "2026-12-10",
+      "source": "Google News — Old Oak Common",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LQXIwYXBrWFJlWEFhSUtUU3NPYnlUYXlYN1BZSWE3dml5bGROekNwZHR2dFIzSFYwWWdlaVdIb0lOMjVxZGJ4RWNhWWg2b3ZYSk9xS2ZlMDUzR1k5?oc=5"
+    },
+    {
+      "title": "TfL finds a fix for Ealing Broadway’s Elizabeth line platform gap",
+      "excerpt": "The large gap between the platform and Elizabeth line trains at Ealing Broadway station will soon shrink after TfL and Network Rail agreed to make changes to the platform design. (c) ianVisits Current",
+      "category": "Transport",
+      "date": "2026-12-07",
+      "source": "Ian Visits",
+      "url": "https://www.ianvisits.co.uk/articles/tfl-finds-a-fix-for-ealing-broadways-elizabeth-line-platform-gap-94697/"
+    },
+    {
+      "title": "A Homeowner Says a New Neighbor Asked Him to Cut Down His Decades-Old Oak Over Leaves in Her Pool, Something 4 Earlier Neighbors Never Asked - NewsBreak: Local News & Alerts",
+      "excerpt": "A Homeowner Says a New Neighbor Asked Him to Cut Down His Decades-Old Oak Over Leaves in Her Pool, Something 4 Earlier Neighbors Never Asked NewsBreak: Local News & Alerts",
+      "category": "Community",
+      "date": "2026-12-05",
+      "source": "Google News — Local Community",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNV0FSRzRGa0Rpejd3OW5XYXI2WXlNdmxxdWhIWlFPMFBWYkV0QUJaVWxyMXpJNEJXUTBpQUJBc2xONXNOSGd2VUt1UTRWNWVMQUl0b1M2WjJWRzVIa2I2R3pydkY4M1h3LVk0UUZGTmZ5dkpsSjlCaDdvX3otUDRJbVk1eWUyTW5HQng0YWt5Zk4xZDB6ZEd2akgwQ2JHY0hMdjVERW1qSUVWR25RSlMzRjRjZmpIaVdrLWJGMnd3Nm42b1hNMTdOLTJEM3dSWUVLeHk1SmdJakhxNXdkQUVaZWhHcDVpSTBJdVhnWW5lcjdUOG01UUphR0w4dGkteHpaM0lPU0FDc3VzVktnS1AtaldjY3dZV0dvN3pIY0RWTzFTRHR0REJDaFc5N2pKZw?oc=5"
+    }
+  ],
+  "events": [
+    {
+      "title": "Next Stop Comedy at Paradise by way of Kensal Green.! - London, England",
+      "date": "2026-12-18",
+      "startTime": null,
+      "venue": "Paradise by way of Kensal Green.",
+      "address": "19 Kilburn Lane, London, W10 4AE",
+      "category": "community",
+      "url": "https://www.eventbrite.com/e/next-stop-comedy-at-paradise-by-way-of-kensal-green-london-england-tickets-2002228652799"
+    },
+    {
+      "title": "Guided Walk: Hidden Histories: The Stories of Willesden Jewish Cemetery",
+      "date": "2026-12-20",
+      "startTime": null,
+      "venue": "Willesden Jewish Cemetery",
+      "address": "Beaconsfield Road, London, NW10 2JE",
+      "category": "tour",
+      "url": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996092802305"
+    }
+  ],
+  "videos": []
+}
