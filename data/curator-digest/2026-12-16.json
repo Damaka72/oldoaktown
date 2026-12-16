@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T03:51:53.103Z",
+  "stats": {
+    "totalInQueue": 167,
+    "candidates": 4,
+    "topPicks": 2,
+    "skipped": 0,
+    "pruned": 0
+  },
+  "topPicks": [
+    {
+      "id": "https-news-google-com-rss-articles-cbmiogfbvv95cux",
+      "title": "Anthro picks DP Building Systems for Old Oak Common - Construction Index",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTBSVVVVSWNhenRpNnhDVFdlR1BSY1VWOGZORjFoeGdEZnpvNmpwZ0xzTTFNd1Z3RnRuUzQ1U0ZveXdXWDBndXV3dU5KcnVZdXBtZ2RScEZWRXVNT0JFbnNpdkVtNlJqT1c1RThaUVZxSjN2UVJnNmdvN0tCQmhaYnl4eEZoNEV3a0JsMkFKRHJJZ3NQRVhHSlRCS2VaYUUwbUHSAaoBQVVfeXFMTzMyNUpOR3liVDAyUDEtOW9mY2pwVXRjbjUteU5oR0E3anI1V1BtXzA3SGVJUC1EdEFtVDUtNTI2WEFXVWtrS0oxSVFoM0pjbGpfbW5GM3ZoWXRsY25HeGR2TVpqaUV0X2JtekFjeXVsMEdaaFFDd0F1QndkUXYxVC16NUpRbVBmQy1kVm9Ca0JUckY2UHR3ZVRDM01DLUV5SWlCOFZ2NGJwcEE?oc=5",
+      "content": "Anthro picks DP Building Systems for Old Oak Common Construction Index",
+      "contentSnippet": "Anthro picks DP Building Systems for Old Oak Common Construction Index",
+      "publishDate": "Tue, 15 Dec 2026 07:33:34 GMT",
+      "author": "Google News — HS2",
+      "source": {
+        "name": "Google News — HS2",
+        "url": "https://news.google.com/rss/search?q=HS2%20%22Old%20Oak%22%20OR%20Euston%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "hs2",
+        "priority": "medium"
+      },
+      "tags": [
+        "hs2",
+        "transport",
+        "infrastructure"
+      ],
+      "imageUrl": null,
+      "metadata": {
+        "fetchedAt": "2026-12-16T03:21:28.661Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 25,
+      "editorialNote": "**Editorial Note:**\n\nThis procurement signals real construction momentum at Old Oak Common. We need to verify: What's DP Building Systems' track record on London projects? How many local jobs might this create? Request detail on timeline and whether community benefits agreements are in place. This shapes our regeneration story—let's get the specifics residents care about."
+    },
+    {
+      "id": "https-news-google-com-rss-articles-cbmibkfvx3lxte1",
+      "title": "Park Royal Bakery Wins National Industry Award - ActonW3",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GZlkwcHZzZTI0ZVZHTlhKN3prMmVKNUhSS01qYmpKaVJiUy1kUXhJN2pMMVJ4QjRCM3htNUZjSE82dEk2SDJWZFhqa211WEEteXc0UFRLbUlCbXJEYXNxWF9QYkVpWWVRM2JmMXVR?oc=5",
+      "content": "Park Royal Bakery Wins National Industry Award ActonW3",
+      "contentSnippet": "Park Royal Bakery Wins National Industry Award ActonW3",
+      "publishDate": "Tue, 15 Dec 2026 12:30:02 GMT",
+      "author": "Google News — Housing",
+      "source": {
+        "name": "Google News — Housing",
+        "url": "https://news.google.com/rss/search?q=(%22Old%20Oak%22%20OR%20%22Park%20Royal%22%20OR%20%22North%20Acton%22%20OR%20%22Willesden%20Junction%22)%20(homes%20OR%20housing%20OR%20development%20OR%20regeneration)%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "housing",
+        "priority": "medium"
+      },
+      "tags": [
+        "housing",
+        "development"
+      ],
+      "imageUrl": null,
+      "metadata": {
+        "fetchedAt": "2026-12-16T03:21:31.281Z",
+        "status": "pending_review"
+      },
+      "curatorScore": 22,
+      "editorialNote": "**Editorial Note:**\n\nGreat local win! Park Royal Bakery's award spotlights Old Oak's existing food manufacturing strength—crucial context as regeneration brings 19,850+ new homes. **To add:** employment numbers, apprenticeship opportunities, whether bakery's expanding. **Fact-check:** Award details, bakery's current workforce, plans during HS2 construction. Angle this as economic resilience, not just feel-good."
+    }
+  ],
+  "skipped": []
+}
