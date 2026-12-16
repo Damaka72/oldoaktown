@@ -81,53 +81,36 @@
       "status": "upcoming"
     },
     {
-      "id": "eb-2004477013707",
-      "title": "Re'Store Christmas Workshops at Acton Makers Market",
-      "date": "2026-12-12",
+      "id": "eb-1996466524117",
+      "title": "North Kensington Library Poetry Group",
+      "date": "2026-12-17",
       "startTime": null,
       "endTime": null,
       "location": {
-        "name": "Churchfield Rd, Acton Makers Market",
-        "address": "27-63, LONDON, W3 6BD"
+        "name": "North Kensington Library",
+        "address": "108 Ladbroke Grove, London, W11 1PZ"
       },
-      "description": "We're bringing Re’Store to Acton Makers Market for a day of festive making!",
-      "category": "networking",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/restore-christmas-workshops-at-acton-makers-market-tickets-2004477013707",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/restore-christmas-workshops-at-acton-makers-market-tickets-2004477013707",
-      "status": "upcoming",
-      "source": "auto-eventbrite"
-    },
-    {
-      "id": "eb-2003058770704",
-      "title": "Diaspora Africa Media and Community Mixer - The Diaspora Exchange",
-      "date": "2026-12-12",
-      "startTime": null,
-      "endTime": null,
-      "location": {
-        "name": "The Library at Willesden Green",
-        "address": "95 High Road, London, NW10 2SF"
-      },
-      "description": "Join Diaspora Africa for an afternoon of conversations, connections and community.",
+      "description": "A weekly poetry writing group.",
       "category": "community",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/diaspora-africa-media-and-community-mixer-the-diaspora-exchange-tickets-2003058770704",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/diaspora-africa-media-and-community-mixer-the-diaspora-exchange-tickets-2003058770704",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/north-kensington-library-poetry-group-tickets-1996466524117",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/north-kensington-library-poetry-group-tickets-1996466524117",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-1996783732897",
-      "title": "Guided Walk: Jewish Communal Leaders",
-      "date": "2026-12-13",
+      "id": "eb-2006064635326",
+      "title": "Bowel Cancer Awareness & Patient Education Session",
+      "date": "2026-12-17",
       "startTime": null,
       "endTime": null,
       "location": {
-        "name": "Willesden Jewish Cemetery",
-        "address": "Beaconsfield Road, London, NW10 2JE"
+        "name": "Golborne Canalside Health Centre",
+        "address": "175A Kensal Road, London, W10 5DD"
       },
-      "description": "Learn remarkable stories of leadership, learning and service exploring the stories in Willesden Jewish Cemetery",
-      "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-jewish-communal-leaders-tickets-1996783732897",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-jewish-communal-leaders-tickets-1996783732897",
+      "description": "Join our free bowel cancer awareness session to learn about symptoms, early detection, NHS screening and how to use a FIT kit.",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.com/e/bowel-cancer-awareness-patient-education-session-tickets-2006064635326",
+      "sourceUrl": "https://www.eventbrite.com/e/bowel-cancer-awareness-patient-education-session-tickets-2006064635326",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -141,7 +124,7 @@
         "name": "Paradise by way of Kensal Green.",
         "address": "19 Kilburn Lane, London, W10 4AE"
       },
-      "description": "Next Stop Comedy brings the best comedians, with new lineups every time, straight to your neighborhood for an unforgettable night of laug...",
+      "description": "Please note: All ticket prices on Eventbrite are in USD. Next Stop Comedy brings the best comedians, with new lineups every time,...",
       "category": "community",
       "registrationUrl": "https://www.eventbrite.com/e/next-stop-comedy-at-paradise-by-way-of-kensal-green-london-england-tickets-2002228652799",
       "sourceUrl": "https://www.eventbrite.com/e/next-stop-comedy-at-paradise-by-way-of-kensal-green-london-england-tickets-2002228652799",
@@ -149,7 +132,24 @@
       "source": "auto-eventbrite"
     },
     {
-      "id": "eb-1996092802305",
+      "id": "eb-2001392832839",
+      "title": "Free English Conversation Group at North Kensington Library (IN PERSON)",
+      "date": "2026-12-19",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "North Kensington Library",
+        "address": "108 Ladbroke Grove, London, W11 1PZ"
+      },
+      "description": "Is English your second language? Do you want to improve your speaking and communication skills? Then this group is for you!",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/free-english-conversation-group-at-north-kensington-library-in-person-tickets-2001392832839",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/free-english-conversation-group-at-north-kensington-library-in-person-tickets-2001392832839",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-2006379693674",
       "title": "Guided Walk: Hidden Histories: The Stories of Willesden Jewish Cemetery",
       "date": "2026-12-20",
       "startTime": null,
@@ -160,8 +160,25 @@
       },
       "description": "Guided walk at London's most surprising cemetery.",
       "category": "tour",
-      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996092802305",
-      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-1996092802305",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-2006379693674",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-hidden-histories-the-stories-of-willesden-jewish-cemetery-tickets-2006379693674",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-2006134684846",
+      "title": "Gentle Walks: Jewish Life, Heritage and Hidden Stories",
+      "date": "2027-01-10",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Willesden Jewish Cemetery",
+        "address": "Beaconsfield Road, London, NW10 2JE"
+      },
+      "description": "Special guided walk for those who might find walking challenging but still wish to enjoy the benefits of a leisurely stroll",
+      "category": "tour",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/gentle-walks-jewish-life-heritage-and-hidden-stories-tickets-2006134684846",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/gentle-walks-jewish-life-heritage-and-hidden-stories-tickets-2006134684846",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -183,6 +200,23 @@
       "source": "auto-eventbrite"
     },
     {
+      "id": "eb-2006439957926",
+      "title": "Overexposure Screening",
+      "date": "2027-01-17",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "ActOne Cinema",
+        "address": "The Old Library, London, W3 6NA"
+      },
+      "description": "Screening of Silence Speaks Volumes, a short film. Screening of the Scorsese-inspired MA film, Overexposure. Used as a proof of concept.",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.com/e/overexposure-screening-tickets-2006439957926",
+      "sourceUrl": "https://www.eventbrite.com/e/overexposure-screening-tickets-2006439957926",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
       "id": "eb-2003345666818",
       "title": "W3 Community Orchard Programme",
       "date": "2027-01-19",
@@ -200,6 +234,23 @@
       "source": "auto-eventbrite"
     },
     {
+      "id": "eb-2006918863345",
+      "title": "Disability Inclusion Training - Harlesden Library (Brent)",
+      "date": "2027-01-21",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Harlesden Library",
+        "address": "49A Craven Park Road, London, NW10 8SE"
+      },
+      "description": "Empowering those who provide community sport and physical activity to create disability-inclusive sport and physical activity environments.",
+      "category": "networking",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/disability-inclusion-training-harlesden-library-brent-tickets-2006918863345",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/disability-inclusion-training-harlesden-library-brent-tickets-2006918863345",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
       "id": "eb-2004128572510",
       "title": "Kintsugi Workshop",
       "date": "2027-01-22",
@@ -213,6 +264,23 @@
       "category": "networking",
       "registrationUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
       "sourceUrl": "https://www.eventbrite.co.uk/e/kintsugi-workshop-tickets-2004128572510",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-1998374185985",
+      "title": "Climate Café",
+      "date": "2027-01-25",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "The Hearth",
+        "address": "16 Lonsdale Road, London, NW6 6RD"
+      },
+      "description": "This event will feature a talk by Amandine Alexandre on Fare Free public transport — the key to a healthier, more equal and more resilient",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/climate-cafe-tickets-1998374185985",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/climate-cafe-tickets-1998374185985",
       "status": "upcoming",
       "source": "auto-eventbrite"
     },
@@ -268,6 +336,23 @@
       "source": "auto-eventbrite"
     },
     {
+      "id": "eb-2006399379555",
+      "title": "From Lyons to Tesco: The Hidden Jewish Stories Behind Britain’s High Street",
+      "date": "2027-02-28",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Willesden Jewish Cemetery",
+        "address": "Beaconsfield Road, London, NW10 2JE"
+      },
+      "description": "Discover the stories of people who shaped the modern high street and the history behind many of the iconic products we still use today",
+      "category": "community",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/from-lyons-to-tesco-the-hidden-jewish-stories-behind-britains-high-street-tickets-2006399379555",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/from-lyons-to-tesco-the-hidden-jewish-stories-behind-britains-high-street-tickets-2006399379555",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
       "id": "eb-1996355413783",
       "title": "Cornwall Photography Tour (incl accomm & rtn transport from London)",
       "date": "2027-03-02",
@@ -315,6 +400,23 @@
       "category": "tour",
       "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-women-of-willesden-tickets-2006245134203",
       "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-women-of-willesden-tickets-2006245134203",
+      "status": "upcoming",
+      "source": "auto-eventbrite"
+    },
+    {
+      "id": "eb-2006245402004",
+      "title": "Guided Walk: Remembering Wartime Willesden",
+      "date": "2027-03-14",
+      "startTime": null,
+      "endTime": null,
+      "location": {
+        "name": "Willesden Jewish Cemetery",
+        "address": "Beaconsfield Road, London, NW10 2JE"
+      },
+      "description": "Explore the lives of those connected to wartime efforts, both on the Front and on the Home Front, who are commemorated in the cemetery",
+      "category": "tour",
+      "registrationUrl": "https://www.eventbrite.co.uk/e/guided-walk-remembering-wartime-willesden-tickets-2006245402004",
+      "sourceUrl": "https://www.eventbrite.co.uk/e/guided-walk-remembering-wartime-willesden-tickets-2006245402004",
       "status": "upcoming",
       "source": "auto-eventbrite"
     }

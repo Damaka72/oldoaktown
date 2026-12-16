@@ -1,66 +1,66 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T03:51:53.103Z",
+  "generatedAt": "2026-12-16T19:03:44.841Z",
   "stats": {
-    "totalInQueue": 167,
-    "candidates": 4,
+    "totalInQueue": 174,
+    "candidates": 3,
     "topPicks": 2,
     "skipped": 0,
     "pruned": 0
   },
   "topPicks": [
     {
-      "id": "https-news-google-com-rss-articles-cbmiogfbvv95cux",
-      "title": "Anthro picks DP Building Systems for Old Oak Common - Construction Index",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTBSVVVVSWNhenRpNnhDVFdlR1BSY1VWOGZORjFoeGdEZnpvNmpwZ0xzTTFNd1Z3RnRuUzQ1U0ZveXdXWDBndXV3dU5KcnVZdXBtZ2RScEZWRXVNT0JFbnNpdkVtNlJqT1c1RThaUVZxSjN2UVJnNmdvN0tCQmhaYnl4eEZoNEV3a0JsMkFKRHJJZ3NQRVhHSlRCS2VaYUUwbUHSAaoBQVVfeXFMTzMyNUpOR3liVDAyUDEtOW9mY2pwVXRjbjUteU5oR0E3anI1V1BtXzA3SGVJUC1EdEFtVDUtNTI2WEFXVWtrS0oxSVFoM0pjbGpfbW5GM3ZoWXRsY25HeGR2TVpqaUV0X2JtekFjeXVsMEdaaFFDd0F1QndkUXYxVC16NUpRbVBmQy1kVm9Ca0JUckY2UHR3ZVRDM01DLUV5SWlCOFZ2NGJwcEE?oc=5",
-      "content": "Anthro picks DP Building Systems for Old Oak Common Construction Index",
-      "contentSnippet": "Anthro picks DP Building Systems for Old Oak Common Construction Index",
-      "publishDate": "Tue, 15 Dec 2026 07:33:34 GMT",
-      "author": "Google News — HS2",
+      "id": "https-news-google-com-rss-articles-cbmiw0fvx3lxte8",
+      "title": "London's miners: Drilling HS2 tunnels beneath the capital - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82dERIekQ5Z2hxTTZVV3JzeG9QVWhMb0pwMzhkY3VwTTVwS1R0eF81S1dCWG1UYWNYZml6cTJ5WkdLVjRORmtHaFU5UXFvOXExcmo1RjFwZmFlekU?oc=5",
+      "content": "London's miners: Drilling HS2 tunnels beneath the capital BBC",
+      "contentSnippet": "London's miners: Drilling HS2 tunnels beneath the capital BBC",
+      "publishDate": "Wed, 16 Dec 2026 05:52:39 GMT",
+      "author": "Google News — Old Oak Common",
       "source": {
-        "name": "Google News — HS2",
-        "url": "https://news.google.com/rss/search?q=HS2%20%22Old%20Oak%22%20OR%20Euston%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-        "category": "hs2",
-        "priority": "medium"
+        "name": "Google News — Old Oak Common",
+        "url": "https://news.google.com/rss/search?q=%22Old%20Oak%20Common%22%20OR%20%22Park%20Royal%22%20OR%20%22Old%20Oak%22%20London%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "general",
+        "priority": "high"
       },
       "tags": [
-        "hs2",
-        "transport",
-        "infrastructure"
+        "news",
+        "regeneration",
+        "community"
       ],
       "imageUrl": null,
       "metadata": {
-        "fetchedAt": "2026-12-16T03:21:28.661Z",
+        "fetchedAt": "2026-12-16T18:33:45.197Z",
         "status": "pending_review"
       },
-      "curatorScore": 25,
-      "editorialNote": "**Editorial Note:**\n\nThis procurement signals real construction momentum at Old Oak Common. We need to verify: What's DP Building Systems' track record on London projects? How many local jobs might this create? Request detail on timeline and whether community benefits agreements are in place. This shapes our regeneration story—let's get the specifics residents care about."
+      "curatorScore": 23,
+      "editorialNote": "**Editorial Note:**\n\nThis BBC piece covers HS2's tunnel-boring work—directly relevant since Old Oak Common is a major hub. We should localize: interview local residents about construction impacts, clarify our timeline vs. BBC's national scope, and verify tunnel routes near homes. Fact-check: employment claims against our 36,350-job target."
     },
     {
-      "id": "https-news-google-com-rss-articles-cbmibkfvx3lxte1",
-      "title": "Park Royal Bakery Wins National Industry Award - ActonW3",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GZlkwcHZzZTI0ZVZHTlhKN3prMmVKNUhSS01qYmpKaVJiUy1kUXhJN2pMMVJ4QjRCM3htNUZjSE82dEk2SDJWZFhqa211WEEteXc0UFRLbUlCbXJEYXNxWF9QYkVpWWVRM2JmMXVR?oc=5",
-      "content": "Park Royal Bakery Wins National Industry Award ActonW3",
-      "contentSnippet": "Park Royal Bakery Wins National Industry Award ActonW3",
-      "publishDate": "Tue, 15 Dec 2026 12:30:02 GMT",
-      "author": "Google News — Housing",
+      "id": "https-news-google-com-rss-articles-cbmi8gfbvv95cux",
+      "title": "London Tube strike: How are Northern line, Elizabeth line and other TfL services impacted by walkout today? - Trending Now Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTG00cGJxcnZWdTBiRDZoWk4wenJhY0JEV21kS2dzanhVem5ZQkctcXg0Tk9NblVGVTZVcnNPZUFmQUI2emIxMUJMYXZINWY2SGpoeTRFekM0OExOS3dKX1RuT1JVU29Md0JkSWo3Wjd0b2tRMncteHNITENmaUhLS2R6Q3BqMW82MW1mM3JKa0pONlpmRWQwaXpxdVpjS3lYWl9mYmF3TUN6dzJEYTdtWmY3ZVhQVm1tVnFVcDlRNGt3TUdxYW1ScHUzdC1BWlJsbUxYU2daR3JOUHBLYXUzY3BOalJUMFJ5Ty1ZVlplWUV0QQ?oc=5",
+      "content": "London Tube strike: How are Northern line, Elizabeth line and other TfL services impacted by walkout today? Trending Now Infrastructure",
+      "contentSnippet": "London Tube strike: How are Northern line, Elizabeth line and other TfL services impacted by walkout today? Trending Now Infrastructure",
+      "publishDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "author": "Google News — Transport",
       "source": {
-        "name": "Google News — Housing",
-        "url": "https://news.google.com/rss/search?q=(%22Old%20Oak%22%20OR%20%22Park%20Royal%22%20OR%20%22North%20Acton%22%20OR%20%22Willesden%20Junction%22)%20(homes%20OR%20housing%20OR%20development%20OR%20regeneration)%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-        "category": "housing",
+        "name": "Google News — Transport",
+        "url": "https://news.google.com/rss/search?q=%22Elizabeth%20line%22%20OR%20%22Old%20Oak%20Common%20station%22%20OR%20%22Old%20Oak%22%20rail%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+        "category": "transport",
         "priority": "medium"
       },
       "tags": [
-        "housing",
-        "development"
+        "transport",
+        "elizabeth line"
       ],
       "imageUrl": null,
       "metadata": {
-        "fetchedAt": "2026-12-16T03:21:31.281Z",
+        "fetchedAt": "2026-12-16T18:33:50.790Z",
         "status": "pending_review"
       },
-      "curatorScore": 22,
-      "editorialNote": "**Editorial Note:**\n\nGreat local win! Park Royal Bakery's award spotlights Old Oak's existing food manufacturing strength—crucial context as regeneration brings 19,850+ new homes. **To add:** employment numbers, apprenticeship opportunities, whether bakery's expanding. **Fact-check:** Award details, bakery's current workforce, plans during HS2 construction. Angle this as economic resilience, not just feel-good."
+      "curatorScore": 7,
+      "editorialNote": "**Editorial Note:**\n\n**Why it matters:** Old Oak residents rely on Elizabeth line and Northern line access for jobs across London. **Local context to add:** How strike impacts HS2 construction schedules and commutes to nearby employment hubs (Park Royal, Wembley). **Fact-check:** Confirm real-time service status and Old Oak Common station opening timeline."
     }
   ],
   "skipped": []
