@@ -1,0 +1,25 @@
+{
+  "id": "https-news-google-com-rss-articles-cbmiw0fvx3lxte8",
+  "title": "London's miners: Drilling HS2 tunnels beneath the capital - BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82dERIekQ5Z2hxTTZVV3JzeG9QVWhMb0pwMzhkY3VwTTVwS1R0eF81S1dCWG1UYWNYZml6cTJ5WkdLVjRORmtHaFU5UXFvOXExcmo1RjFwZmFlekU?oc=5",
+  "content": "London's miners: Drilling HS2 tunnels beneath the capital BBC",
+  "contentSnippet": "London's miners: Drilling HS2 tunnels beneath the capital BBC",
+  "publishDate": "Wed, 16 Dec 2026 05:52:39 GMT",
+  "author": "Google News — HS2",
+  "source": {
+    "name": "Google News — HS2",
+    "url": "https://news.google.com/rss/search?q=HS2%20%22Old%20Oak%22%20OR%20Euston%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+    "category": "hs2",
+    "priority": "medium"
+  },
+  "tags": [
+    "hs2",
+    "transport",
+    "infrastructure"
+  ],
+  "imageUrl": null,
+  "metadata": {
+    "fetchedAt": "2026-12-16T18:33:46.592Z",
+    "status": "pending_review"
+  }
+}
