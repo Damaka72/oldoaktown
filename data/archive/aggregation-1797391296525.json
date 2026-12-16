@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16T03:21:36.525Z",
+  "totalItemsFetched": 14,
+  "bySource": {
+    "Construction Enquirer": 1,
+    "Google News — Old Oak Common": 3,
+    "Google News — HS2": 1,
+    "Google News — Housing": 3,
+    "Google News — Transport": 2,
+    "Google News — Jobs & Business": 4
+  },
+  "byCategory": {
+    "construction": 1,
+    "general": 3,
+    "hs2": 1,
+    "housing": 3,
+    "transport": 2,
+    "employment": 4
+  },
+  "byPriority": {
+    "medium": 11,
+    "high": 3
+  },
+  "itemsInReviewQueue": 169
+}
